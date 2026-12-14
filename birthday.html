@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday Shourya! · Pick a Version</title>
+  <meta name="description" content="Harsh ne Shourya ke birthday ke liye do versions banaye hain: Vibe Coded aur Own Coded.">
+  <meta property="og:title" content="Happy Birthday Shourya!">
+  <meta property="og:description" content="Do versions, ek wish: Harsh Vibe Coded ya Harsh Own Coded. Kaunsa kholega?">
+  <meta name="theme-color" content="#fff8f2">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Fraunces:opsz,wght@9..144,700;9..144,800&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap">
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      padding: 32px 18px 40px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+      color: #262220;
+      background-color: #fff8f2;
+      background-image:
+        radial-gradient(circle at 10% 6%, rgba(255, 196, 214, 0.75), transparent 38%),
+        radial-gradient(circle at 92% 94%, rgba(255, 226, 160, 0.7), transparent 38%);
+    }
+
+    .page {
+      width: 100%;
+      max-width: 760px;
+      text-align: center;
+    }
+
+    .date {
+      margin: 0;
+      font-family: "Caveat", cursive;
+      font-size: 24px;
+      font-weight: 700;
+      color: #e0486d;
+    }
+
+    h1 {
+      margin: 4px 0 10px;
+      font-family: "Fraunces", Georgia, serif;
+      font-size: clamp(34px, 9vw, 54px);
+      font-weight: 800;
+      line-height: 1.05;
+      letter-spacing: -0.02em;
+    }
+
+    h1 span {
+      color: #ff4d79;
+    }
+
+    .sub {
+      margin: 0 auto 28px;
+      max-width: 330px;
+      font-size: 15px;
+      line-height: 1.55;
+      color: #6f5f5a;
+    }
+
+    .options {
+      display: grid;
+      gap: 16px;
+      max-width: 440px;
+      margin: 0 auto;
+    }
+
+    .option {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      padding: 24px 22px;
+      text-align: left;
+      text-decoration: none;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .option:hover {
+      transform: translateY(-4px);
+    }
+
+    .option:active {
+      transform: scale(0.98);
+    }
+
+    .option:focus-visible {
+      outline: 3px solid #ff4d79;
+      outline-offset: 4px;
+    }
+
+    .label {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    .option h2 {
+      margin: 10px 0 8px;
+      line-height: 1.15;
+    }
+
+    .option p {
+      margin: 0 0 20px;
+      font-size: 14px;
+      line-height: 1.55;
+    }
+
+    .cta {
+      margin-top: auto;
+      display: inline-block;
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    /* Vibe card uses the night party look of the vibe-coded site */
+    .vibe {
+      border-radius: 28px;
+      border: 1px solid rgba(255, 190, 11, 0.35);
+      background: linear-gradient(160deg, #0b0816 0%, #1a1034 55%, #2a1446 100%);
+      box-shadow: 0 20px 45px rgba(21, 14, 43, 0.35);
+      color: #fff9f2;
+    }
+
+    .vibe .label {
+      color: #fcd34d;
+    }
+
+    .vibe h2 {
+      font-family: "Fraunces", Georgia, serif;
+      font-size: 28px;
+      font-weight: 700;
+      color: #fde68a;
+    }
+
+    .vibe p {
+      color: rgba(255, 249, 242, 0.72);
+    }
+
+    .vibe .cta {
+      padding: 11px 20px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #ff6b8b, #ff9f1c, #ffbe0b);
+      color: #0b0816;
+    }
+
+    /* Own card uses the same pink and white look as the hand-coded site */
+    .own {
+      border-radius: 20px;
+      border: 2px solid #ffb3c6;
+      background: #ffffff;
+      box-shadow: 0 20px 45px rgba(255, 77, 121, 0.12);
+      color: #333333;
+      font-family: Arial, sans-serif;
+    }
+
+    .own .label {
+      color: #ff4d79;
+    }
+
+    .own h2 {
+      font-family: Arial, sans-serif;
+      font-size: 26px;
+      font-weight: bold;
+      color: #ff4d79;
+    }
+
+    .own p {
+      color: #555555;
+    }
+
+    .own .cta {
+      padding: 12px 20px;
+      border-radius: 12px;
+      background: #ff4d79;
+      color: #ffffff;
+    }
+
+    .sign {
+      margin: 28px 0 0;
+      font-family: "Caveat", cursive;
+      font-size: 22px;
+      font-weight: 700;
+      color: #8a7670;
+    }
+
+    @media (min-width: 720px) {
+      .options {
+        grid-template-columns: 1fr 1fr;
+        max-width: 760px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .option {
+        transition: none;
+      }
+
+      .option:hover,
+      .option:active {
+        transform: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="page">
+    <p class="date">15 December &middot; Birthday Special</p>
+    <h1>Happy Birthday, <span>Shourya!</span></h1>
+    <p class="sub">Harsh ne tere liye do versions banaye hain. Kaunsa kholega?</p>
+
+    <div class="options">
+      <a class="option vibe" href="birthday-vibe.html">
+        <span class="label">Option 1</span>
+        <h2>Harsh Vibe Coded</h2>
+        <p>Surprise gate, 3-2-1 countdown, cake, music aur swipe wali diary.</p>
+        <span class="cta">Open Vibe Version &rarr;</span>
+      </a>
+
+      <a class="option own" href="birthday-own.html">
+        <span class="label">Option 2</span>
+        <h2>Harsh Own Coded</h2>
+        <p>Simple HTML, CSS aur thoda sa JS. Ek hi file, khud ke haathon se likha.</p>
+        <span class="cta">Open Own Version &rarr;</span>
+      </a>
+    </div>
+
+    <p class="sign">&mdash; Harsh &amp; Mechatronics Squad</p>
+  </main>
+</body>
+</html>
